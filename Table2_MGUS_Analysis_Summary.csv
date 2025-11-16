@@ -1,0 +1,7 @@
+"Metric","Value"
+"Total genera analyzed",200
+"High-confidence escape candidates",7
+"Genera with reduced correlation in MGUS",3
+"Genera with enhanced correlation in MGUS",4
+"Strongest escape (Roseburia)",0.94
+"Strongest enhancement (Escherichia)",0.835

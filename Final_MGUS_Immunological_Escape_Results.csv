@@ -1,0 +1,8 @@
+"Genus","Escape_Magnitude","Escape_Direction","Potential_Impact"
+"Roseburia",0.94,"Reduced in MGUS","Loss of beneficial function"
+"Escherichia",0.835,"Enhanced in MGUS","Potential pathogenicity"
+"Clostridium",0.788,"Enhanced in MGUS","Potential pathogenicity"
+"Faecalibacterium",0.762,"Reduced in MGUS","Loss of beneficial function"
+"Bifidobacterium",0.738,"Reduced in MGUS","Loss of beneficial function"
+"Clostridium",0.72,"Enhanced in MGUS","Potential pathogenicity"
+"Ruminococcus",0.716,"Enhanced in MGUS","Unknown significance"

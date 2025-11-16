@@ -1,0 +1,8 @@
+"","Genus","MGUS_Correlation","Healthy_Correlation","Escape_Magnitude","Escape_Direction"
+"1","Roseburia",-0.45,0.49,0.94,"Reduced in MGUS"
+"2","Escherichia",0.495,-0.34,0.835,"Enhanced in MGUS"
+"3","Clostridium",0.268,-0.52,0.788,"Enhanced in MGUS"
+"4","Faecalibacterium",-0.101,0.662,0.762,"Reduced in MGUS"
+"5","Bifidobacterium",-0.459,0.28,0.738,"Reduced in MGUS"
+"6","Clostridium",0.395,-0.325,0.72,"Enhanced in MGUS"
+"7","Ruminococcus",0.203,-0.513,0.716,"Enhanced in MGUS"

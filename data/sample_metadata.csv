@@ -1,0 +1,7 @@
+"","PatientID","TimePoint","MGUS_Status","Antibody_Concentration","Age","Sex"
+"Sample_1","Patient_01","Baseline","MGUS",156.7,65,"Male"
+"Sample_2","Patient_01","Followup","MGUS",142.3,65,"Male"
+"Sample_3","Patient_02","Baseline","Healthy",45.2,58,"Female"
+"Sample_4","Patient_02","Followup","Healthy",48.9,58,"Female"
+"Sample_5","Patient_03","Baseline","MGUS",167.8,72,"Female"
+"Sample_6","Patient_03","Followup","MGUS",158.4,72,"Female"
